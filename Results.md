@@ -70,4 +70,3 @@ The block memory is used by the map image, exactly: 160 × 120 pixels × 12 bits
 | Characters wasted shots on balloons far from the castle | Each character now targets the balloon furthest along the road |
 | Rounds 11–15 showed no number on the 7-segment display | Fixed the round display to show a tens digit for every round from 10 to 15 |
 | We tried adding character upgrades and a range preview <!-- add what went wrong --> | Went back to an earlier version without those features, while keeping all 15 rounds |
-| Quartus "undefined entity" and missing-file errors | Added every module and `map.mif` to the project and kept one shared, up-to-date copy of the files |
