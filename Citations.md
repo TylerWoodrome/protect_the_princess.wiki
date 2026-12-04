@@ -1,6 +1,6 @@
 ## Code
 
-All Verilog modules in this project were written by our team (Tyler Woodrome and Lucas Simpson):
+All Verilog modules in this project were written by our team (Tyler Woodrome and Lucas Simpson), with help from an AI assistant (see **AI assistance** below):
 
 | File | Author |
 |---|---|
@@ -12,10 +12,13 @@ All Verilog modules in this project were written by our team (Tyler Woodrome and
 | `characters.v` | Team |
 | `map_rom.v` / `map.mif` | Team |
 
-<!-- If you used an AI assistant or any outside code, list it here with a link and the code it affected, as your course policy requires. Example:
-
 ### AI assistance
-We used Claude (Anthropic) to help write and debug parts of the Verilog, including the PS/2 receiver glitch filter:
+
+We used **Claude** (Anthropic), an AI assistant, throughout the project. It helped us write and debug much of the Verilog (including the PS/2 receiver, the keyboard decoder, balloon movement, character attacks and the round controller), fix Quartus compile errors, and draft this wiki. Our team designed the game, chose the features and balance, tested everything on the DE1-SoC, and made the final decisions.
+
+- Claude: <https://claude.ai>
+
+Example of AI-assisted code: the glitch filter in `ps2_receiver.v`, added to fix dropped and garbled keypresses:
 
 ```verilog
 // clock must hold its new level for 200 cycles (4 us) to count
@@ -28,7 +31,6 @@ if(clk_sync[1] != clk_clean) begin
 end else
     filt_cnt <= 0;
 ```
--->
 
 ## Design references and ideas
 
