@@ -8,7 +8,7 @@ ECE 287 Final Project. Team: **Tyler Woodrome** and **Lucas Simpson**
 
 [![Protect the Princess demo](https://img.youtube.com/vi/-zJtx1m-hdE/0.jpg)](https://youtu.be/-zJtx1m-hdE)
 
-*Click the image to watch the demo on YouTube.*
+*Click the image to watch the demo video on YouTube.*
 
 ---
 
