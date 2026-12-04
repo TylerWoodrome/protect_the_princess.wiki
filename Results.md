@@ -2,8 +2,7 @@ The finished game runs on the DE1-SoC with a VGA monitor and a PS/2 keyboard. Al
 
 ## Demo video
 
-<!-- Replace VIDEO_ID with your YouTube video ID -->
-[![Protect the Princess demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/VIDEO_ID)
+[![Protect the Princess demo](https://img.youtube.com/vi/-zJtx1m-hdE/0.jpg)](https://youtu.be/-zJtx1m-hdE)
 
 ## Screenshots
 
