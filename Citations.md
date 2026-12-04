@@ -14,7 +14,7 @@ All Verilog modules in this project were written by our team (Tyler Woodrome and
 
 ### AI assistance
 
-We used **Claude** (Anthropic), an AI assistant, throughout the project. It helped us write and debug much of the Verilog (including the PS/2 receiver, the keyboard decoder, balloon movement, character attacks and the round controller), fix Quartus compile errors, and draft this wiki. Our team designed the game, chose the features and balance, tested everything on the DE1-SoC, and made the final decisions.
+We used **Claude** (Anthropic), an AI assistant, throughout the project. It helped us write and debug some of the Verilog (including the PS/2 receiver, the keyboard decoder), fix Quartus compile errors. Our team designed the game, chose the features and balance, tested everything on the DE1-SoC, and made the final decisions.
 
 - Claude: <https://claude.ai>
 
